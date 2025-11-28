@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<script>
+if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+<html>
+<head>
+    <title>Report Issue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 style="text-align:center;">Report a Civic Issue</h2>
+
+<form id="issueForm">
+
+    <label>Upload Image:</label>
+    <input type="file" id="image" accept="image/*" required>
+
+    <label>Select Department:</label>
+    <select id="department" required>
+        <option value="">-- Choose --</option>
+        <option>PWD (Roads)</option>
+        <option>Municipality (Garbage)</option>
+        <option>Electricity Dept</option>
+        <option>Water Works</option>
+    </select>
+
+    <label>Description:</label>
+    <textarea id="description" required></textarea>
+
+    <label>Location:</label>
+    <input type="text" id="location" placeholder="Fetching location..." readonly>
+
+    <button type="submit" class="btn">Submit Issue</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
